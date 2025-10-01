@@ -1,0 +1,151 @@
+/* FUENTE-RESET*/
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Questrial&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  padding: 1rem;
+  background-image: url("Imagenes/navbar.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+.navbar .container-fluid .imgnavbar {
+  width: 20rem;
+}
+.navbar .container-fluid .imghome {
+  width: 64px;
+  height: 64px;
+}
+
+.nav-link {
+  font-family: "Questrial", sans-serif;
+  color: black;
+}
+
+h1 {
+  color: rgb(21, 141, 181);
+  font-family: "Questrial", sans-serif;
+  font-size: 48px;
+  border-style: solid;
+  border-color: rgb(21, 141, 181);
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: rgb(244, 86, 123);
+  font-family: "Questrial", sans-serif;
+  text-decoration: underline;
+  text-align: center;
+}
+
+.ulindex {
+  color: black;
+  font-family: "Nunito", sans-serif;
+}
+
+p {
+  color: black;
+  font-family: "Nunito", sans-serif;
+  font-size: 1rem;
+}
+
+.pindex {
+  text-align: center;
+}
+
+.footer-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.marcaregistrada {
+  height: 240px;
+}
+
+#formulario-turno {
+    background: white;
+    padding: 30px; 
+    border-radius: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); 
+    max-width: 450px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #007bff; /* Labels en azul de marca */
+    width: 100%;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px; 
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #cce5ff; /* Borde suave */
+    border-radius: 8px;
+    font-size: 1em;
+}
+
+button[type="submit"] {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #28a745; /* Verde para la acción de "Registrar" */
+    color: white;
+    font-size: 1.2em;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 8px;
+    border: none;
+    transition: background-color 0.3s ease-in-out;
+}
+button[type="submit"]:hover {
+    background-color: #1e7e34;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#feedback-mensaje-error {
+    margin-top: 15px;
+    font-weight: bold;
+    color: red;
+    text-align: center;
+    max-width: 450px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.dato-turno {
+    font-weight: 700;
+    color: #000;
+}
+
+#lista-pacientes-contenedor {
+    max-width: 800px;
+    margin: 40px auto;
+}
+
+#lista-pacientes {
+    list-style: none;
+    padding: 0;
+}
+
+#lista-pacientes li {
+    background: white;
+    margin-bottom: 10px;
+    padding: 12px;
+    border-left: 6px solid #007bff; /* Línea de acento azul */
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
